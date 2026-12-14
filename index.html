@@ -1,169 +1,97 @@
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EnnyUnlimited Portfolio</title>
-    <link rel="shortcut icon" href="assets/eu-logo-512.png" type="image/png">
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #333;
-        }
-
-        header {
-            background-color: #0f172a;
-            color: white;
-            padding: 1rem;
-            /* text-align: center; */
-            /* margin-left: 2%; */
-        }
-
-        nav {
-            text-align: center;
-            margin: 1rem 0;
-        }
-
-        nav a {
-            margin: 0 1rem;
-            text-decoration: none;
-            color: #0f172a;
-            transition: 0.3s;
-            border-right: 2px solid;
-             padding-right: 15px;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-            transition: ease-in-out;
-        }
- main {
-      flex: 1;
-      padding: 3rem 2rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 1.5rem;
-      text-align: center;
-    }
-
-    main h2 {
-      font-weight: 600;
-      font-size: 2rem;
-      color: var(--blue);
-      margin: 0;
-    }
-
-    main p {
-      max-width: 600px;
-      font-size: 1.1rem;
-      color: var(--black);
-    }
-     .btn-primary {
-      background: var(--blue);
-      color: var(--white);
-      padding: 0.75rem 1.5rem;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 1rem;
-      transition: background 0.3s ease;
-    }
-
-    .btn-primary:hover {
-      background: #002299;
-    }
-
-        .section {
-            padding: 2rem;
-            max-width: 900px;
-            margin: auto;
-            column-gap: 10px;
-            display: flex;
-        }
-
-        
-        form input,
-        form textarea {
-            width: 100%;
-            margin-bottom: 1rem;
-            padding: 0.5rem;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            border: 2px solid;
-        }
-
-        form button {
-            background: #0f172a;
-            color: white;
-            border: none;
-            padding: 0.7rem 1.5rem;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-
-        @media (max-width: 768px) {
-    header {
-        text-align: center;
-    }
-
-    nav a {
-        display: block;
-        margin: 0.5rem 0;
-        border-right: none;
-    }
-
-    main {
-        padding: 1.5rem 1rem;
-        gap: 1rem;
-    }
-
-    main h2 {
-        font-size: 1.5rem;
-    }
-
-    main p {
-        font-size: 1rem;
-    }
-}
-
-      
-    </style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EnnyUnlimited | Portfolio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="assets/eu-logo-192.webp" rel="shortcut icon"/>
+<link href="style.css" rel="stylesheet"/>
 </head>
-
 <body>
-    <header>
-        <img src="assets/eu-logo-192.png" alt="">
-        <h1>EnnyUnlimited</h1>
-        <p>Frontend Developer | HTML • CSS • JavaScript</p>
-    </header>
-
-    <nav>
-        <a href="aboutme.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="contacts.html">Contact</a>
-    </nav>
-
-   <main>
-     <main>
-    <h2>Welcome to my techspace.</h2>
-    <p>Welcome to my developer portfolio—a showcase of modern, responsive web projects built with precision, performance, and purpose. Every tool and feature here reflects a passion for clean code, smart design, and real-world usability.</p>
-
-    <a href="aboutme.html">
-      <button class="btn-primary">Explore➡️</button>
-    </a>
-  </main>
-   </main>
-
-     
-
-   
-  
-</body>
-
+<!-- NAVBAR -->
+<nav aria-label="Main navigation" class="navbar"><a class="logo" href="index.html"><img alt="" src="assets/eu-logo-192.webp"/><span>EnnyUnlimited</span></a><button aria-controls="main-links" aria-expanded="false" class="menu-toggle" type="button">Menu <span aria-hidden="true">☰</span></button><ul class="nav-links" id="main-links"><li><a href="journey.html">Journey</a></li><li><a href="projects.html">Projects</a></li><li><a href="index.html#engineering">Engineering</a></li><li><a href="index.html#apex">Apex</a></li><li><a href="index.html#contact">Connect</a></li></ul></nav>
+<!-- HERO -->
+<main><section class="hero">
+<div class="aurora aurora-1"></div>
+<div class="aurora aurora-2"></div>
+<div class="hero-content">
+<p class="tagline reveal">
+            ENGINEERING STUDENT • DEVELOPER • PROBLEM SOLVER
+        </p>
+<h1 class="reveal-title">
+           Engineering Solutions <br/>
+Beyond The Classroom.
+        </h1>
+<div class="hero-badge">Founder of Apex Creators · Building across software and hardware</div>
+<p class="hero-text reveal">I build software, explore electronics and develop practical engineering solutions, with a growing focus on instrumentation, control and automation.</p>
+<div class="hero-buttons">
+<a class="btn-primary" href="#projects">
+                View Projects
+            </a>
+<a class="btn-secondary" href="#journey">
+                My Journey
+            </a>
+</div>
+</div>
+<div class="scroll-indicator">
+        ↓ Scroll to Explore
+    </div>
+</section><section class="trust-bar">
+<p>Built for learning.</p>
+<span></span>
+<p>Built for businesses.</p>
+<span></span>
+<p>Powered by curiosity.</p>
+</section><section class="philosophy">
+<div class="philo-glow philo-glow-1"></div>
+<div class="philo-glow philo-glow-2"></div>
+<div class="philo-card">
+<span class="reveal-title">MY APPROACH</span>
+<h2 class="reveal">I build to understand. I engineer to solve.</h2>
+<p class="reveal">From software to sensors and embedded systems, every project starts with a question: what problem does this solve, and how can I make the solution better?</p>
+</div>
+</section><section class="stats">
+<div class="stats-header">
+<span class="reveal-title">IMPACT SO FAR</span>
+<h2 class="reveal">
+            Building Experience Through
+            Real Projects.
+        </h2>
+</div>
+<div class="stats-grid">
+<div class="stat-card reveal">
+<h3 class="counter" data-project-count="" data-target="11">11</h3>
+<p>Projects &amp; experiments in archive</p>
+</div>
+<div class="stat-card reveal">
+<h3 class="counter" data-suffix="+" data-target="5">5+</h3>
+<p>Years since first tech experience</p>
+</div>
+<div class="stat-card reveal">
+<h3 class="counter" data-target="2">2</h3>
+<p>Core disciplines: software &amp; hardware</p>
+</div>
+<div class="stat-card infinity reveal">
+<h3>01</h3>
+<p>Founder-led initiative: Apex Creators</p>
+</div>
+</div>
+</section><section class="journey ambient" id="journey"><div class="journey-header"><span class="reveal-title">MY JOURNEY</span><h2 class="reveal-title">From curiosity to engineering solutions.</h2><p class="section-intro reveal">A path through programming, product development, electronics and instrumentation.</p></div><div class="chapter-grid">
+<a class="chapter-card reveal" href="journey.html#origins"><span class="chapter-index">01 / 2021</span><h3>Where it began</h3><p>JSS2 curiosity, Scratch, Omni Box, early builds and the lessons of failure.</p><span class="chapter-link">Explore chapter ↗</span></a>
+<a class="chapter-card reveal" href="journey.html#software"><span class="chapter-index">02 / 2025</span><h3>From code to products</h3><p>Web development training and practical software projects.</p><span class="chapter-link">Explore chapter ↗</span></a>
+<a class="chapter-card reveal" href="journey.html#engineering-study"><span class="chapter-index">03 / 2025–PRESENT</span><h3>Engineering foundations</h3><p>Electrical and electronics engineering, circuits and systems thinking.</p><span class="chapter-link">Explore chapter ↗</span></a>
+<a class="chapter-card reveal" href="journey.html#embedded"><span class="chapter-index">04 / 2026–PRESENT</span><h3>Beyond the screen</h3><p>Arduino, repairs, embedded systems, Apex Verity and my direction in ICE.</p><span class="chapter-link">Explore chapter ↗</span></a></div><div class="section-action reveal"><a class="btn-primary" href="journey.html">Explore my full journey <span aria-hidden="true">→</span></a></div></section><section class="projects" id="projects">
+<div class="projects-header">
+<span>SELECTED SOFTWARE PROJECTS</span>
+<h2>Software with a purpose.</h2>
+<p>Digital products for education and business.</p>
+</div>
+<div class="projects-grid" data-featured="Software"><p class="empty-state">Explore the project archive for software projects.</p></div><div class="section-action"><a class="btn-primary" href="projects.html">Explore all projects →</a></div>
+</section><section class="engineering ambient" id="engineering"><div class="section-heading"><span class="eyebrow reveal-title">ENGINEERING &amp; INNOVATION</span><h2 class="reveal-title">From digital ideas to physical systems.</h2><p class="section-intro reveal">My work is expanding into embedded electronics, measurement and control.</p></div><div class="projects-grid" data-featured="Engineering"><p class="empty-state">Explore the archive for engineering projects.</p></div><div class="section-action"><a class="btn-primary" href="projects.html?category=Engineering">Explore engineering projects →</a></div><div class="engineering-grid v3-highlights"><article class="competition-card reveal"><span class="eyebrow">COMPETITION EXPERIENCE / 2026</span><h3>Build Nigeria · Microscale Forge</h3><p>I entered with Apex Verity but did not reach the top ten. Exams, debugging and the difficulty of securing a buyer shaped my understanding of what it takes to turn a prototype into a product.</p><a class="text-link" href="journey.html#competition">Read the full experience →</a></article><article class="competition-card reveal"><span class="eyebrow">TECHNICAL DIRECTION</span><h3>Instrumentation &amp; control</h3><p>Building foundations in measurement, sensors, automation and embedded systems, with Apex Hydra as a planned practical application.</p><a class="text-link" href="journey.html#ice">Explore my learning path →</a></article></div></section><section class="focus ambient" id="builds"><div class="focus-header"><span class="reveal-title">CURRENT FOCUS</span><h2 class="reveal-title">What I'm working towards.</h2></div><div class="focus-grid"><article class="focus-card reveal"><div class="focus-top"><h3>Apex Verity</h3><span>Prototype</span></div><p>Refining a working prototype, gathering reliable test evidence and working towards a product.</p></article><article class="focus-card reveal"><div class="focus-top"><h3>Apex Hydra</h3><span>Concept</span></div><p>Exploring contactless water-level measurement and automation as a practical ICE learning project.</p></article><article class="focus-card reveal"><div class="focus-top"><h3>Technical growth</h3><span>Learning</span></div><p>Arduino, IoT, STM32, repair and control fundamentals; Raspberry Pi and industrial experience are future goals.</p></article></div></section><section class="brand-section ambient" id="apex"><div class="brand-panel reveal"><img alt="Apex Creators wordmark" loading="lazy" src="assets/apex-wordmark.webp"/><div><span class="eyebrow">FOUNDER-LED INITIATIVE</span><h2>Engineering, explained. Ideas, built.</h2><p>Apex Creators is my platform for teaching engineering and technology, sharing the reality of building and developing products that solve practical problems. My ambition is to reach learners worldwide and build a sustainable engineering business.</p><a class="text-link" href="journey.html#apex">The vision behind Apex Creators →</a></div></div></section><section class="contact ambient" id="contact"><div class="section-heading"><span class="eyebrow reveal-title">BEYOND THE BUILD</span><h2 class="reveal-title">Building. Learning. Documenting.</h2><p class="section-intro reveal">I document my engineering and software journey through Apex Creators, sharing the process behind practical technology.</p></div><div class="social-grid"><article class="competition-card reveal"><img alt="Apex Creators" class="social-logo" loading="lazy" src="assets/apex-monogram.webp"/><span class="eyebrow">01 / LONG-FORM &amp; SHORTS</span><h3>YouTube</h3><p>In-depth tutorials, project builds and engineering explanations, with shorter clips for quick learning.</p><a class="text-link" href="https://youtube.com/@realapexcreators" rel="noopener noreferrer" target="_blank">@realapexcreators ↗</a></article><article class="competition-card reveal"><img alt="Apex Creators" class="social-logo" loading="lazy" src="assets/apex-monogram.webp"/><span class="eyebrow">02 / SHORT-FORM</span><h3>Instagram</h3><p>Quick concepts, engaging explanations, teasers and behind-the-scenes progress, with deeper lessons on YouTube.</p><a class="text-link" href="https://www.instagram.com/realapexcreators/" rel="noopener noreferrer" target="_blank">@realapexcreators ↗</a></article></div><div class="section-action"><a class="btn-primary" href="https://github.com/dynamostarzzz" rel="noopener noreferrer" target="_blank">Find my work on GitHub ↗</a></div></section></main>
+<footer class="site-footer"><span>© <span data-year="">2026</span> EnnyUnlimited</span><span>Engineering Student · Developer · Problem Solver</span><a href="index.html">Back to top ↑</a></footer>
+<script src="projects.js"></script><script src="script.js"></script></body>
 </html>
